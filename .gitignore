@@ -1,0 +1,23 @@
+# Ignore all vendor files
+/vendor/
+
+# Ignore environment files
+.env
+
+# Ignore log files
+/storage/logs/*.log
+
+# Ignore SQLite database
+*.sqlite
+*.sqlite3
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore composer lock file (optional - uncomment if you want to ignore it)
+# composer.lock
