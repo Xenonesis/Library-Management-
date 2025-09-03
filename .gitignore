@@ -3,12 +3,12 @@
 
 # Ignore environment files
 .env
+.env.backup
 
 # Ignore log files
 /storage/logs/*.log
 
 # Ignore SQLite database
-*.sqlite
 *.sqlite3
 
 # Ignore IDE files
@@ -19,5 +19,34 @@
 .DS_Store
 Thumbs.db
 
-# Ignore composer lock file (optional - uncomment if you want to ignore it)
-# composer.lock
+# Ignore composer files (except composer.json)
+composer.phar
+composer.lock
+
+# Ignore Laravel specific files
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Ignore storage files (except .gitignore files)
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+# Ignore node modules
+node_modules/
+
+# Ignore PhpStorm IDE files
+/.idea/
+
+# Ignore VIM files
+*.swp
+*.swo
+
+# Ignore backup files
+*~
+*.bak
