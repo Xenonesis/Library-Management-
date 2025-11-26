@@ -21,7 +21,7 @@ Thumbs.db
 
 # Ignore composer files (except composer.json)
 composer.phar
-composer.lock
+# composer.lock  # Removed to commit composer.lock for consistent dependencies
 
 # Ignore Laravel specific files
 /bootstrap/cache/*
