@@ -33,4 +33,11 @@ Route::middleware('auth:sanctum')->group(function () {
     // Book Assignment & Return System
     Route::post('/assign-book', [BookAssignmentController::class, 'assignBook']);
     Route::post('/return-book', [BookAssignmentController::class, 'returnBook']);
+
+// Notification routes
+Route::post('/notifications/subscribe', [App\Http\Controllers\NotificationController::class, 'subscribe']);
+Route::post('/notifications/test', [App\Http\Controllers\NotificationController::class, 'sendTest']);
+Route::get('/notifications/due-books', [App\Http\Controllers\NotificationController::class, 'checkDueBooks']);
+Route::get('/notifications/settings', [App\Http\Controllers\NotificationController::class, 'getSettings']);
+Route::post('/notifications/settings', [App\Http\Controllers\NotificationController::class, 'updateSettings']);
 });

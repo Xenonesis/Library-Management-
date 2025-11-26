@@ -10,6 +10,7 @@ class Book extends BaseModel
         'isbn',
         'published_year',
         'available_copies',
+        'total_copies',
     ];
 
     public function assignments()

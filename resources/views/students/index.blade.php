@@ -54,4 +54,9 @@
         </div>
     </div>
 @endif
+
+<!-- Floating Action Button -->
+<a href="{{ route('students.create') }}" class="fab" title="Register New Student">
+    🎓
+</a>
 @endsection

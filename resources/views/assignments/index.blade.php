@@ -114,4 +114,9 @@
         </div>
     </div>
 @endif
+
+<!-- Floating Action Button -->
+<a href="{{ route('assignments.create') }}" class="fab" title="Assign Book">
+    📋
+</a>
 @endsection
